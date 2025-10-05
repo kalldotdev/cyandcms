@@ -1,0 +1,41 @@
+---
+import "../styles/global.css";
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+    <meta name="title" content={title || "cyandcms"} />
+    <meta name="description" content={description || "cyandcms"} />
+    {
+      import.meta.env.PROD ? (
+        <meta name="robots" content="index, follow" />
+      ) : (
+        <meta name="robots" content="noindex, nofollow" />
+      )
+    }
+    <meta name="keywords" content="your, relevant, keywords" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title || "cyandcms"} />
+    <meta property="og:description" content={description || "cyandcms"} />
+    <meta property="og:image" content="/og-image.jpg" />
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content={title || "cyandcms"} />
+    <meta property="twitter:description" content={description || "cyandcms"} />
+    <meta property="twitter:image" content="/og-image.jpg" />
+  </head>
+  <body class="bg-black text-white">
+    <slot />
+    <div class="isolate"></div>
+  </body>
+</html>

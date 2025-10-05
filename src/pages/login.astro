@@ -1,0 +1,15 @@
+---
+import Layout from "@/layouts/base.astro";
+import LoginForm from "@/components/auth/login-form";
+import { getSession } from "@/lib/auth/server";
+
+// Redirect if already logged in
+const session = await getSession(Astro);
+if (session) {
+  return Astro.redirect("/dashboard");
+}
+---
+
+<Layout title="Login">
+  <LoginForm client:load />
+</Layout>
