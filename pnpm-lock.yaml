@@ -14,6 +14,9 @@ importers:
       '@fontsource-variable/chivo-mono':
         specifier: ^5.2.8
         version: 5.2.8
+      '@fontsource-variable/geist-mono':
+        specifier: ^5.2.7
+        version: 5.2.7
       '@hookform/resolvers':
         specifier: ^5.2.2
         version: 5.2.2(react-hook-form@7.64.0(react@19.2.0))
@@ -554,6 +557,9 @@ packages:
 
   '@fontsource-variable/chivo-mono@5.2.8':
     resolution: {integrity: sha512-UcIsV0jrlNY5Svx3wxvUflC3ziPRDWVUvvZJA13n6TK6umZIpeOkuSbysZiuch4u9bp22fzTSb7HE0FJ9y0juw==}
+
+  '@fontsource-variable/geist-mono@5.2.7':
+    resolution: {integrity: sha512-ZKlZ5sjtalb2TwXKs400mAGDlt/+2ENLNySPx0wTz3bP3mWARCsUW+rpxzZc7e05d2qGch70pItt3K4qttbIYA==}
 
   '@hexagon/base64@1.1.28':
     resolution: {integrity: sha512-lhqDEAvWixy3bZ+UOYbPwUbBkwBq5C1LAJ/xPC8Oi+lL54oyakv/npbA0aU2hgCsx/1NUd4IBvV03+aUBWxerw==}
@@ -3318,6 +3324,8 @@ snapshots:
   '@floating-ui/utils@0.2.10': {}
 
   '@fontsource-variable/chivo-mono@5.2.8': {}
+
+  '@fontsource-variable/geist-mono@5.2.7': {}
 
   '@hexagon/base64@1.1.28': {}
 
